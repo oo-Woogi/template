@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>em 중첩의 함정</title>
+    <style>
+        ul { font-size:  1.5em;}
+    </style>
+</head>
+<body>
+    <ul>
+        <li>1단계 (24px)
+            <ul><li>2단계 (36px)
+                <ul><li>3단계 (54px)</li></ul>
+            </li></ul>
+        </li>
+    </ul>
+</body>
+</html>

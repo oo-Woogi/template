@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <style>
+        .wrap {
+            width: 500px;
+            height: 500px;
+            background-color: lightgray;
+            flex-direction: row;
+            display: flex;
+            justify-content: space-between;
+        }
+        .wrap > div {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .wrap  > div > div{
+            color: white;
+            line-height: 100px;
+            text-align: center;    
+            font-size: 40px;
+            height: 100px;
+            width: 100px;
+        }     
+        .blue {
+            background-color: #4967d8;
+        }    
+        .pink {
+            background-color: #ea8676;
+        }
+        .yellow {
+            background-color: yellow;
+        }
+</style>
+</head>
+<body>
+<div class="wrap">
+    <div class="left-side">
+        <div class="blue">A</div>
+        <div class="pink">B</div>
+        <div class="yellow">C</div>
+    </div>
+    <div class="center">
+        <div class="blue">D</div>
+        <div class="yellow">E</div>
+        </div>
+    <div class="right-side">
+        <div class="yellow">H</div>
+        <div class="pink">G</div>
+        <div class="blue">F</div>
+    </div>
+</div>
+</body>
+</html>

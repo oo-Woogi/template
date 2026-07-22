@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  .cards {
+    display: flex;
+    flex-direction: column;  /* 기본: 세로 (모바일 우선) */
+    gap: 10px;
+  }
+
+  @media (min-width: 768px) {
+    .cards {
+      flex-direction: row;   /* 태블릿 이상: 가로 */
+    }
+  }
+</style>
+
+</head>
+<body>
+    <div class="cards">
+  <div>카드1</div>
+  <div>카드2</div>
+  <div>카드3</div>
+</div>
+</body>
+</html>
