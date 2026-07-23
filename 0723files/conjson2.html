@@ -1,0 +1,17 @@
+const jsonUrl = 'https://jwonchi.github.io/kopoclass/JSON/supJson.json';
+
+// fetch API 로 JSON 파일 가져오기
+fetch(jsonUrl)
+  .then(response => {
+    // 응답을 JSON 으로 변환
+    return response.json();
+  })
+  .then(data => {
+    // 변환된 JSON 객체 사용
+    console.log(data);
+    console.log(data.members[0].name);
+  })
+  .catch(error => {
+    // 오류 처리
+    console.error('JSON 파일을 가져오는 데 실패했습니다.', error);
+  });
